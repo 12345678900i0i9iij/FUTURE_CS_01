@@ -37,6 +37,9 @@ Authorization determines what an authenticated user is allowed to access.
 **Authentication:** Not required for this public demo endpoint.  
 **Authorization:** Not assessed in this exercise.
 
+
 ## 4. Conclusion
 
 Authentication and authorization are important API security controls. The JSONPlaceholder endpoint was used only for basic educational GET-request observation. No authentication or authorization vulnerability was tested or confirmed.
+
+Only authorized educational testing was performed.
