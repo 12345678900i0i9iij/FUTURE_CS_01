@@ -1,0 +1,29 @@
+SAMPLE 03: PHISHING EMAIL
+
+From: security@paypaI.example
+Subject: URGENT - Account Suspension Warning
+
+Dear Customer,
+
+Your account access may be suspended due to an alleged security issue.
+
+This email uses urgent language to pressure the recipient into taking immediate action.
+
+ANALYSIS:
+
+1. Possible brand impersonation.
+2. Urgent and threatening language.
+3. Suspicious sender identity.
+4. Potential credential theft attempt.
+
+Classification: PHISHING
+
+Risk Level: HIGH
+
+RECOMMENDATION:
+
+Do not click unexpected links.
+Never share passwords or OTPs.
+Verify alerts through official channels.
+
+Note: This is a fictional training sample.
