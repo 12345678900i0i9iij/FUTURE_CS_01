@@ -1,26 +1,36 @@
-# Future Interns - Cyber Security Internship
+# Task 02 – Phishing Email Detection & Awareness System
 
-## Task 02: Phishing Email Detection & Awareness System
+## Project Overview
+This project demonstrates how to identify and classify phishing emails using fictional educational email samples.
 
-### Project Overview
-This project focuses on identifying phishing emails and creating awareness about email-based cyber threats.
+## Objectives
+- Identify common phishing indicators.
+- Classify emails as Safe, Suspicious or Phishing.
+- Understand basic email header security checks.
+- Create phishing prevention and awareness guidelines.
 
-### Objectives
-- Identify spoofed sender addresses.
-- Detect suspicious domains and links.
-- Classify emails as Safe, Suspicious, or Phishing.
-- Analyze email security indicators.
-- Provide prevention guidelines.
-
-### Tools
-- Phishing email samples
-- Email Header Analyzer
-- Web Browser
-- Google Docs / MS Word
+## Tools Used
 - GitHub
+- Text-based email samples
+- Email header security concepts
+- Markdown documentation
 
-### Deliverable
-Professional Phishing Detection & Awareness Report.
+## Project Structure
+- `Email_Samples/` – Fictional email samples.
+- `Analysis/` – Email analysis and header security documentation.
+- `Report/` – Final project report.
+- `Screenshots/` – Evidence of project work.
 
-### Status
-Project setup started.
+## Classification Summary
+
+| Sample | Classification | Risk |
+|---|---|---|
+| Sample 01 | Safe | Low |
+| Sample 02 | Suspicious | Medium |
+| Sample 03 | Phishing | High |
+
+## Important Note
+All email samples are fictional and created for educational purposes. No real users or organizations were targeted.
+
+## Conclusion
+This project demonstrates basic phishing awareness, email classification and prevention practices.
