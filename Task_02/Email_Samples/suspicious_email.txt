@@ -1,0 +1,27 @@
+SAMPLE 02: SUSPICIOUS EMAIL
+
+From: support@example-security.test
+Subject: Account Verification Required
+
+Dear Customer,
+
+We noticed unusual activity on your account.
+
+Please review your account information through the official website.
+
+Regards,
+Account Support Team
+
+ANALYSIS:
+
+1. Unusual sender domain.
+2. Unexpected verification request.
+3. Sender identity requires verification.
+4. No authentication evidence is available.
+
+Classification: SUSPICIOUS
+
+Risk Level: MEDIUM
+
+Recommendation:
+Verify the sender through an independently obtained official contact channel.
